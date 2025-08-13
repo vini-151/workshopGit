@@ -29,9 +29,33 @@
 		39874C8F2E4D0203008F96D8 /* gitWorkshopUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = gitWorkshopUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		39874CA72E4D069F008F96D8 /* Exceptions for "gitWorkshop" folder in "gitWorkshop" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				todo.txt,
+			);
+			target = 39874C722E4D0202008F96D8 /* gitWorkshop */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		39874CA82E4D069F008F96D8 /* Exceptions for "gitWorkshop" folder in "Compile Sources" phase from "gitWorkshop" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 39874C6F2E4D0202008F96D8 /* Sources */;
+			membershipExceptions = (
+				todo.txt,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		39874C752E4D0202008F96D8 /* gitWorkshop */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				39874CA72E4D069F008F96D8 /* Exceptions for "gitWorkshop" folder in "gitWorkshop" target */,
+				39874CA82E4D069F008F96D8 /* Exceptions for "gitWorkshop" folder in "Compile Sources" phase from "gitWorkshop" target */,
+			);
 			path = gitWorkshop;
 			sourceTree = "<group>";
 		};
